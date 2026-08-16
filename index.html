@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <meta name="theme-color" content="#07131f" />
+  <title>La Odisea de Teseo — Fase 1</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <canvas id="game" aria-label="La Odisea de Teseo"></canvas>
+
+    <section id="startOverlay" class="overlay visible">
+      <div class="panel">
+        <div class="eyebrow">OLIMPO</div>
+        <h1>La Odisea de Teseo</h1>
+        <p>Fase 1 · navegación, Areté y Fuego Griego.</p>
+        <button id="startBtn">Zarpar</button>
+        <small>← → / A D para navegar · ESPACIO o TAP para Fuego Griego</small>
+      </div>
+    </section>
+
+    <section id="hephaestusOverlay" class="overlay cinematic">
+      <div class="cinematic-stage">
+        <div class="forge-sparks"></div>
+        <div class="hammer">🔨</div>
+        <h2>HEFESTO</h2>
+        <p id="hephaestusText">«Todavía no has aprendido a respetar el fuego.»</p>
+        <button id="hephaestusBtn">Continuar</button>
+      </div>
+    </section>
+
+    <section id="gameOverOverlay" class="overlay">
+      <div class="panel">
+        <div class="eyebrow">NAUFRAGIO</div>
+        <h2>La mar reclama otra nave</h2>
+        <p id="finalStats"></p>
+        <button id="restartBtn">Volver a zarpar</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
